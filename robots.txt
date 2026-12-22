@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /Cosmosis-Team-Astro3D/index21.html
 
-Sitemap: https://aradhykushwaha633-ops.github.io/Cosmosis-Team-Astro3D/sitemap.xml
+Sitemap: https://aradhy-13.github.io/Team-Cosmosis/sitemap.xml
+Sitemap: https://team-cosmosis.aradhy041.workers.dev/sitemap.xml
